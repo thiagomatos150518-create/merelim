@@ -1,0 +1,120 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CORPO DO SITE */
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #111;
+    padding: 15px 0;
+}
+
+#cabec {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+#cabec a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+#cabec a:hover {
+    color: #f0a500;
+}
+
+/* ===== MAIN ===== */
+main {
+    min-height: 80vh;
+    padding-bottom: 40px;
+}
+
+/* TÍTULO */
+main h2 {
+    margin-top: 80px;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+
+/* ===== PRODUTOS ===== */
+#prod {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: 0 20px;
+}
+
+#prod img {
+    width: 100%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#prod img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ===== BOTÃO ===== */
+
+#perso {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: #111;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#perso:hover {
+    background-color: #f0a500;
+    transform: scale(1.05);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    
+}
+a{
+    text-decoration: none;
+}
+.produto{
+    color: black;
+     font-family: Arial, Helvetica, sans-serif;
+     
+    
+}
+.back-rede{
+    border-top: solid 1px gray;
+     display: flex;
+    
+    align-items: center;
+}
+.redes{
+    height: 30px;
+    padding: 0;
+    margin: 1%
+   
+}
